@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manos em Call | A sua resenha oficial</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #0f172a; color: white; font-family: 'Inter', sans-serif; }
+        .glow-button { transition: 0.3s; box-shadow: 0 0 15px rgba(139, 92, 246, 0.5); }
+        .glow-button:hover { box-shadow: 0 0 25px rgba(139, 92, 246, 0.8); transform: scale(1.05); }
+        .gradient-text { background: linear-gradient(90deg, #8b5cf6, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body>
+
+    <nav class="flex justify-between items-center p-6 max-w-7xl mx-auto">
+        <h1 class="text-2xl font-bold tracking-tighter">MANOS EM <span class="gradient-text">CALL</span></h1>
+        <div class="space-x-6 hidden md:block">
+            <a href="#" class="hover:text-purple-400 transition">Início</a>
+            <a href="#" class="hover:text-purple-400 transition">Recursos</a>
+            <a href="#" class="hover:text-purple-400 transition">Comunidade</a>
+        </div>
+        <button class="bg-purple-600 px-6 py-2 rounded-full font-bold glow-button">Entrar</button>
+    </nav>
+
+    <section class="flex flex-col items-center text-center mt-20 px-4">
+        <span class="bg-purple-900/30 text-purple-400 text-xs font-bold px-4 py-1 rounded-full mb-4 border border-purple-500/30">DISPONÍVEL AGORA</span>
+        <h2 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+            A resenha oficial <br> <span class="gradient-text">começa aqui.</span>
+        </h2>
+        <p class="text-gray-400 max-w-2xl text-lg mb-10">
+            O ponto de encontro perfeito para quem busca áudio cristalino, zero delay e a melhor conexão com os manos. Sem burocracia, só chegar e puxar a cadeira.
+        </p>
+        
+        <div class="flex flex-col md:flex-row gap-4">
+            <button onclick="startCall()" class="bg-white text-black px-10 py-4 rounded-xl font-bold text-lg hover:bg-gray-200 transition">
+                <i class="fas fa-plus mr-2"></i> Criar Sala Grátis
+            </button>
+            <button class="border border-gray-600 px-10 py-4 rounded-xl font-bold text-lg hover:bg-gray-800 transition">
+                <i class="fas fa-sign-in-alt mr-2"></i> Inserir Código
+            </button>
+        </div>
+    </section>
+
+    <section class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto mt-32 px-6">
+        <div class="bg-slate-800/50 p-8 rounded-3xl border border-gray-700">
+            <i class="fas fa-microphone-alt text-purple-500 text-3xl mb-4"></i>
+            <h3 class="text-xl font-bold mb-2">Áudio HD</h3>
+            <p class="text-gray-400 text-sm">Cancelamento de ruído inteligente para focar apenas na voz.</p>
+        </div>
+        <div class="bg-slate-800/50 p-8 rounded-3xl border border-gray-700">
+            <i class="fas fa-bolt text-pink-500 text-3xl mb-4"></i>
+            <h3 class="text-xl font-bold mb-2">Zero Latência</h3>
+            <p class="text-gray-400 text-sm">Servidores ultra rápidos para você nunca perder o tempo da piada.</p>
+        </div>
+        <div class="bg-slate-800/50 p-8 rounded-3xl border border-gray-700">
+            <i class="fas fa-shield-alt text-blue-500 text-3xl mb-4"></i>
+            <h3 class="text-xl font-bold mb-2">Privacidade</h3>
+            <p class="text-gray-400 text-sm">Criptografia de ponta a ponta. Suas conversas ficam na sala.</p>
+        </div>
+    </section>
+
+    <footer class="mt-40 border-t border-gray-800 p-10 text-center text-gray-500">
+        <p>&copy; 2026 Manos em Call - Conectando a sua resenha.</p>
+    </footer>
+
+    <script>
+        function startCall() {
+            alert("Iniciando sua sala no Manos em Call... Prepare o mic!");
+        }
+    </script>
+</body>
+</html>
